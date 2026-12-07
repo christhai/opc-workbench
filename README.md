@@ -75,7 +75,7 @@ WORKBENCH_PLUGINS=openclaw,workbuddy,claude-code   # backend/.env.local，只写
 
 ## 免费版与付费包
 
-**免费版就是这个仓库**：全部代码和文档都公开，个人使用以及自己业务的内部使用不收费（见 [LICENSE](LICENSE)）。你可以自己照文档完成全部接入。
+**免费版就是这个仓库**：源码和文档公开（采用 BSL 1.1，属于「源码公开」，不是 OSI 定义的开源），个人使用以及自己业务的内部使用不收费，不能把它或基于它的服务卖给第三方（见 [LICENSE](LICENSE)）。你可以自己照文档完成全部接入。
 
 **付费包**不是更强的代码，而是帮你省时间、少踩坑的配套内容，不在本仓库里：
 
@@ -83,9 +83,9 @@ WORKBENCH_PLUGINS=openclaw,workbuddy,claude-code   # backend/.env.local，只写
 |---|---|---|
 | 工作台程序（前后端、演示模式、本地 SQLite） | 有 | — |
 | Agent 接口与说明（[AGENT-API](docs/AGENT-API.md)） | 有 | — |
-| OpenClaw 控制台插件、飞书/小红书/公众号采集器 | 有 | — |
+| OpenClaw / WorkBuddy / Claude Code 自动化插件，飞书、小红书、公众号、知识星球采集 | 有 | — |
 | Notion 字段说明（[NOTION-TEMPLATE](docs/NOTION-TEMPLATE.md)） | 有，需自己照表建库 | 可一键复制的 Notion 模板 |
-| Claude Code / OpenClaw 技能（如 `opc-worklog`） | 只有接口说明，需自己写 | 调好的成品技能 |
+| Claude Code / OpenClaw / WorkBuddy 技能（如 `opc-worklog`） | 只有接口说明，需自己写 | 调好的成品技能 |
 | 配置与运营方法 | 通用文档 | 实战配置示例与使用手册 |
 | 更新 | 随仓库更新 | 付费包内容的持续更新 |
 | 安装与答疑 | 社区 Issues | 以购买页的说明为准 |
