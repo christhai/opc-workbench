@@ -1,0 +1,8 @@
+{
+  "hubPageId": "<Notion 页面「一人公司·决策」的 id>",
+  "decisionDs": "<决策库 data source id>",
+  "okrDs": "<目标与 OKR>",
+  "notesDs": "<要点纪要>",
+  "experimentsDs": "<营销实验>",
+  "taskDs": "<任务库 data source id>"
+}

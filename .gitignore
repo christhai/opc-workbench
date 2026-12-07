@@ -1,0 +1,77 @@
+# ===== 凭证与密钥（P0：绝不提交） =====
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# 本机画像与运行时状态
+work-profile.local.json
+.runtime/
+
+# ===== 本地数据库与 SQLite 运行时文件 =====
+backend/data/*
+!backend/data/.gitkeep
+
+# 本地辅助工具构建产物
+backend/native/bin/
+
+# ===== 日志 =====
+logs/
+*.log
+
+# ===== 构建产物 =====
+backend/dist/
+frontend/dist/
+frontend/vite.config.js
+frontend/*.tsbuildinfo
+frontend/*.js.timestamp-*.mjs
+
+# ===== 依赖 =====
+node_modules/
+
+# ===== 系统文件 =====
+.DS_Store
+
+# ===== 2026-11-05 补充 =====
+# 数据库（各种写法）
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+
+# 本机配置、令牌和密钥（工作台的数据目录配置：项目、Notion 库 id、技能摘要等）
+*.local.json
+*.local
+*.pem
+*.key
+*.p12
+id_rsa*
+id_ed25519*
+agent-token
+*.token
+secrets/
+
+# 备份和临时文件
+*.bak
+*.bak-*
+*.orig
+docs/backup-*/
+tmp/
+
+# 编辑器和 AI 工具的本机目录
+.idea/
+.vscode/
+.devin/
+.claude/
+.windsurf/
+.cursor/
+
+# 测试覆盖率
+coverage/
+*.tsbuildinfo
+
+# 数据目录只提交 .gitkeep 和 *.example.json
+!backend/data/*.example.json
+
+# 个人标识黑名单（scripts/check-personal-data.sh 读取，不入库）
+.personal-patterns

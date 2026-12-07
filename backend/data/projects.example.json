@@ -1,0 +1,23 @@
+{
+  "projects": [
+    {
+      "id": "my-project",
+      "product": "xhs",
+      "name": "项目名",
+      "channel": "小红书",
+      "positioning": "一句话定位",
+      "startDate": null,
+      "weeks": 6,
+      "postsPerWeek": 3,
+      "hoursBudget": 12,
+      "hoursBudgetWeeks": 4,
+      "leadsTarget": 2,
+      "epicPageId": "<Notion Epic 页面 id>",
+      "links": {
+        "project": "https://www.notion.so/…",
+        "epic": "https://www.notion.so/…",
+        "decision": "https://www.notion.so/…"
+      }
+    }
+  ]
+}
