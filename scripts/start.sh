@@ -55,7 +55,7 @@ chmod 600 .runtime/backend.pid
 
 for _ in $(seq 1 40); do
   if curl -fsS --noproxy '*' --max-time 2 "$HEALTH" >/dev/null 2>&1; then
-    printf 'OPC 一个公司 v%s 已启动：%s\n' "$(cat VERSION)" "$HOME_URL"
+    printf 'OPC 一人公司 v%s 已启动：%s\n' "$(cat VERSION)" "$HOME_URL"
     if [[ "${OPEN_BROWSER:-1}" == '1' && "$(uname -s)" == 'Darwin' ]]; then
       open "$HOME_URL" || true
     fi

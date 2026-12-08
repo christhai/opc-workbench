@@ -1,4 +1,4 @@
-# OPC 一个公司 · DESIGN.md
+# OPC 一人公司 · DESIGN.md
 
 > 状态：**Active / V2.1**  
 > 生效日期：2026-08-24  
@@ -6,13 +6,13 @@
 > 视觉基准：[`docs/design-v2/reference-command-white-orange-yellow.png`](docs/design-v2/reference-command-white-orange-yellow.png)  
 > 方法来源：[OpenDesign](https://github.com/nexu-io/open-design) 的 `DESIGN.md` 品牌合同思路 + [Design OS](https://github.com/buildermethods/design-os) 的“规划 → 设计系统 → 分区设计 → 交付”流程。
 
-本文件是 OPC 一个公司前端视觉的**唯一事实来源**。当参考图、旧 CSS、页面内联样式、历史截图或开发者临时判断与本文件冲突时，以本文件为准。
+本文件是 OPC 一人公司前端视觉的**唯一事实来源**。当参考图、旧 CSS、页面内联样式、历史截图或开发者临时判断与本文件冲突时，以本文件为准。
 
 ---
 
 ## 1. 产品与设计目标
 
-OPC 一个公司是一个本地优先的「一人公司」经营工作台，以 Notion 为主要数据源，汇集任务看板、产品线、内容流水线、飞书与小红书创作者数据。
+OPC 一人公司是一个本地优先的「一人公司」经营工作台，以 Notion 为主要数据源，汇集任务看板、产品线、内容流水线、飞书与小红书创作者数据。
 
 新版视觉不是游戏界面，也不是普通 SaaS 后台。它应像一张由办公打印机输出的、干净克制的个人指挥面板：
 

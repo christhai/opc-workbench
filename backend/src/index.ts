@@ -775,7 +775,7 @@ app.listen(PORT, BIND_HOST, () => {
   if (interrupted > 0) {
     console.log(`[sync] interrupted ${interrupted} orphan running run(s)`);
   }
-  console.log(`✅ OPC 一个公司后端已启动: http://127.0.0.1:${PORT}`);
+  console.log(`✅ OPC 一人公司后端已启动: http://127.0.0.1:${PORT}`);
   if (process.env.DISABLE_SCHEDULERS === '1') return;
   startProductivityScheduler();
 });

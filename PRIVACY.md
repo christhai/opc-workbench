@@ -1,6 +1,6 @@
 # Privacy and data flow
 
-OPC 一个公司 (OPC · One-Person Company) is designed as a single-user, local-first macOS application. The SQLite database and all local caches stay on the machine unless an optional connector is explicitly enabled.
+OPC 一人公司 (OPC · One-Person Company) is designed as a single-user, local-first macOS application. The SQLite database and all local caches stay on the machine unless an optional connector is explicitly enabled.
 
 ## Safe defaults
 

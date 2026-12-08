@@ -66,10 +66,10 @@ export default function AppShell() {
       <aside className="sidebar">
         <div className="sidebar-brand">
           <div className="sidebar-logo">
-            <img src="/favicon.svg" alt="OPC 一个公司" width="44" height="44" />
+            <img src="/favicon.svg" alt="OPC 一人公司" width="44" height="44" />
           </div>
           <div>
-            <div className="sidebar-title">OPC 一个公司</div>
+            <div className="sidebar-title">OPC 一人公司</div>
             <div className="sidebar-sub">ONE-PERSON COMPANY</div>
           </div>
         </div>
