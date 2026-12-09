@@ -73,24 +73,7 @@ WORKBENCH_PLUGINS=openclaw,workbuddy,claude-code   # backend/.env.local，只写
 
 所有采集器默认关闭；未配置时不会打开 Chrome 或访问任何会话。
 
-## 免费版与付费包
-
-**免费版就是这个仓库**：源码和文档公开（采用 BSL 1.1，属于「源码公开」，不是 OSI 定义的开源），个人使用以及自己业务的内部使用不收费，不能把它或基于它的服务卖给第三方（见 [LICENSE](LICENSE)）。你可以自己照文档完成全部接入。
-
-**付费包**不是更强的代码，而是帮你省时间、少踩坑的配套内容，不在本仓库里：
-
-| | 免费版（本仓库） | 付费包 |
-|---|---|---|
-| 工作台程序（前后端、演示模式、本地 SQLite） | 有 | — |
-| Agent 接口与说明（[AGENT-API](docs/AGENT-API.md)） | 有 | — |
-| OpenClaw / WorkBuddy / Claude Code 自动化插件，飞书、小红书、公众号、知识星球采集 | 有 | — |
-| Notion 字段说明（[NOTION-TEMPLATE](docs/NOTION-TEMPLATE.md)） | 有，需自己照表建库 | 可一键复制的 Notion 模板 |
-| Claude Code / OpenClaw / WorkBuddy 技能（如 `opc-worklog`） | 只有接口说明，需自己写 | 调好的成品技能 |
-| 配置与运营方法 | 通用文档 | 实战配置示例与使用手册 |
-| 更新 | 随仓库更新 | 付费包内容的持续更新 |
-| 安装与答疑 | 社区 Issues | 以购买页的说明为准 |
-
-付费包的具体内容、价格与服务范围以购买页为准。需要在自己或他人的设备上做收费的安装、配置或托管服务，需要作者的商业授权（见 [License](#license)），有需要请通过小红书联系作者。
+> **使用提醒：** 通过 CDP 访问各平台后台属于自动化访问，可能受到平台规则或风控的限制，例如要求重新登录、出现验证码、限制访问，严重时可能影响账号。请只用于自己的账号，保持低频、只读；是否使用、使用后果由你自行判断并承担。不想承担这类风险时，不要配置 `WORKBENCH_CDP_URL`，其余功能不受影响。详见 [docs/CHROME-CDP.md](docs/CHROME-CDP.md)。
 
 ## 常见问题
 
@@ -122,22 +105,11 @@ cd backend && npm test
 cd ../frontend && npm test && npm run build
 ```
 
-## 隐私发布门槛
-
-发布前在未安装依赖、未生成构建物的干净树中运行：
-
-```bash
-./scripts/privacy-check.sh
-./scripts/check-personal-data.sh
-```
-
-前者阻止 `.env.local`、SQLite、备份、日志、`node_modules`、`dist` 与疑似凭证进入发行树；后者确保没有遗留个人标识。更多边界见 [PRIVACY.md](PRIVACY.md)。
-
 ## 已知限制
 
-- 完整功能只支持 macOS；Linux CI 只验证非原生核心代码。
 - v0.1 没有远程访问、多人协作或云部署安全模型。
 - 飞书的可读范围受登录态、CLI 版本和平台权限影响；各平台采集依赖其网页后台的结构，平台改版后可能需要更新。
+- 通过 CDP 的平台采集可能受平台规则或风控限制，不保证长期可用，也不保证不影响账号（见上方「使用提醒」）。
 - AI 规划结果仍需要用户复核。
 - 停止服务后删除 `backend/data` 可清空本地运行数据。
 

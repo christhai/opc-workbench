@@ -77,7 +77,7 @@ curl -s -X DELETE "$OPC_URL/api/agent/worklog/<id>" -H "Authorization: Bearer $O
 
 ## 接入 Claude Code
 
-Claude Code 能执行 `curl`，所以按上面的接口说明让它调用即可（先读 `options`，没有明确时长就先问用户，写入时带 `idempotencyKey`）。现成的 `opc-worklog` 技能包含在[付费包](../README.md#免费版与付费包)里。
+Claude Code 能执行 `curl`，所以按上面的接口说明让它调用即可（先读 `options`，没有明确时长就先问用户，写入时带 `idempotencyKey`）。也可以按上面的接口说明，自己写一个记录工时的技能。
 
 如果 Claude Code 开启了 Bash 沙箱，访问 `127.0.0.1` 会被代理拒绝（`curl` 退出码 7）。在用户级 `~/.claude/settings.json` 里只放行这一个地址：
 
